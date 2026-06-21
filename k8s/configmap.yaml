@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: iris-api-config
+  namespace: iris
+data:
+  APP_ENV: "production"
+  MODEL_NAME: "iris-logreg"
